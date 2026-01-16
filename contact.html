@@ -12,48 +12,247 @@
 
 <body>
 
-<nav class="navbar navbar-expand-lg navbar-dark bg-success sticky-top shadow">
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top shadow" style="background: linear-gradient(135deg, #0f9b0f 0%, #00d084 100%);">
   <div class="container">
-    <a class="navbar-brand fw-bold" href="index.html">Vermont</a>
-    <div class="collapse navbar-collapse">
+    <a class="navbar-brand fw-bold fs-3" href="index.html">
+      <i class="bi bi-globe-americas"></i> Vermont Travel
+    </a>
+    <button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div id="menu" class="collapse navbar-collapse">
       <ul class="navbar-nav ms-auto">
-        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-        <li class="nav-item"><a class="nav-link" href="activities.html">Activities</a></li>
-        <li class="nav-item"><a class="nav-link" href="reserve.html">Reservations</a></li>
-        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="index.html"><i class="bi bi-house-door"></i> Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="activities.html"><i class="bi bi-compass"></i> Activities</a></li>
+        <li class="nav-item"><a class="nav-link" href="reserve.html"><i class="bi bi-calendar-check"></i> Reservations</a></li>
+        <li class="nav-item"><a class="nav-link active fw-semibold" href="contact.html"><i class="bi bi-envelope"></i> Contact</a></li>
       </ul>
     </div>
   </div>
 </nav>
 
-<div class="container my-5 text-center">
-  <a href="https://maps.google.com" target="_blank">
-    <img src="images/map.jpg" class="img-fluid rounded shadow mb-4 contact-img">
-  </a>
+<div class="container my-5">
+  <h2 class="text-center mb-3">Biz Bilan Bog'laning</h2>
+  <p class="text-center text-muted mb-5">Savollaringiz bormi? Biz bilan bog'laning va professional maslahat oling!</p>
 
-  <h4>Contact Information</h4>
-  <p>
-    Vermont State Parks<br>
-    Montpelier, VT<br>
-    Phone: 1-888-409-7579<br>
-    Email: anr.parks@vermont.gov
-  </p>
+  <div class="row g-4 mb-5">
+    
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0 contact-info-card">
+        <div class="card-body text-center p-4">
+          <div class="icon-circle mb-3">
+            <i class="bi bi-geo-alt-fill fs-1 text-success"></i>
+          </div>
+          <h5 class="card-title">Bizning Manzil</h5>
+          <p class="card-text">
+            Vermont State Parks<br>
+            1 National Life Drive, Davis 2<br>
+            Montpelier, VT 05620-3801<br>
+            United States
+          </p>
+          <a href="https://maps.google.com?q=Montpelier,VT" target="_blank" class="btn btn-outline-success btn-sm">
+            <i class="bi bi-map"></i> Xaritada Ko'rish
+          </a>
+        </div>
+      </div>
+    </div>
 
-  <div class="mt-4">
-    <a href="https://t.me/" target="_blank" class="fs-2 mx-3 text-primary">
-      <i class="bi bi-telegram"></i>
-    </a>
-    <a href="https://instagram.com" target="_blank" class="fs-2 mx-3 text-danger">
-      <i class="bi bi-instagram"></i>
-    </a>
-    <a href="https://facebook.com" target="_blank" class="fs-2 mx-3 text-primary">
-      <i class="bi bi-facebook"></i>
-    </a>
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0 contact-info-card">
+        <div class="card-body text-center p-4">
+          <div class="icon-circle mb-3">
+            <i class="bi bi-telephone-fill fs-1 text-primary"></i>
+          </div>
+          <h5 class="card-title">Telefon Raqamlar</h5>
+          <p class="card-text">
+            <strong>Asosiy:</strong> 1-888-409-7579<br>
+            <strong>Mahalliy:</strong> (802) 828-1534<br>
+            <strong>Faks:</strong> (802) 828-3544<br>
+            <small class="text-muted">Ish vaqti: 8:00 - 18:00</small>
+          </p>
+          <a href="tel:+18884097579" class="btn btn-outline-primary btn-sm">
+            <i class="bi bi-telephone"></i> Qo'ng'iroq Qilish
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="card h-100 shadow-sm border-0 contact-info-card">
+        <div class="card-body text-center p-4">
+          <div class="icon-circle mb-3">
+            <i class="bi bi-envelope-fill fs-1 text-danger"></i>
+          </div>
+          <h5 class="card-title">Email Manzillar</h5>
+          <p class="card-text">
+            <strong>Umumiy:</strong><br>
+            info@vermont-travel.com<br>
+            <strong>Bron qilish:</strong><br>
+            reservations@vermont.gov<br>
+            <strong>Qo'llab-quvvatlash:</strong><br>
+            support@vermont-travel.com
+          </p>
+          <a href="mailto:info@vermont-travel.com" class="btn btn-outline-danger btn-sm">
+            <i class="bi bi-envelope"></i> Xat Yuborish
+          </a>
+        </div>
+      </div>
+    </div>
+
   </div>
+
+  <div class="row mb-5">
+    <div class="col-lg-6 mb-4">
+      <div class="card shadow border-0 h-100">
+        <div class="card-body p-4">
+          <h4 class="card-title mb-4"><i class="bi bi-clock-history"></i> Ish Vaqti</h4>
+          <table class="table table-borderless">
+            <tbody>
+              <tr>
+                <td><strong>Dushanba - Juma:</strong></td>
+                <td class="text-end">8:00 - 18:00</td>
+              </tr>
+              <tr>
+                <td><strong>Shanba:</strong></td>
+                <td class="text-end">9:00 - 17:00</td>
+              </tr>
+              <tr>
+                <td><strong>Yakshanba:</strong></td>
+                <td class="text-end">10:00 - 16:00</td>
+              </tr>
+              <tr>
+                <td><strong>Bayramlar:</strong></td>
+                <td class="text-end">Yopiq</td>
+              </tr>
+            </tbody>
+          </table>
+          <div class="alert alert-info mt-3">
+            <i class="bi bi-info-circle"></i> Yozgi mavsumda (iyun-avgust) kundalik 24/7 qo'llab-quvvatlash mavjud.
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-lg-6 mb-4">
+      <div class="card shadow border-0 h-100">
+        <div class="card-body p-4">
+          <h4 class="card-title mb-4"><i class="bi bi-chat-dots"></i> Tez Bog'lanish Formasi</h4>
+          <form>
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Ismingiz" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email manzilingiz" required>
+            </div>
+            <div class="mb-3">
+              <input type="tel" class="form-control" placeholder="Telefon raqamingiz">
+            </div>
+            <div class="mb-3">
+              <select class="form-select">
+                <option selected>Mavzu tanlang</option>
+                <option value="1">Umumiy savol</option>
+                <option value="2">Bron qilish</option>
+                <option value="3">Shikoyat</option>
+                <option value="4">Hamkorlik</option>
+              </select>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="3" placeholder="Xabaringizni yozing..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-success w-100">
+              <i class="bi bi-send"></i> Xabar Yuborish
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="row mb-5">
+    <div class="col-12">
+      <div class="card shadow border-0">
+        <div class="card-body p-4">
+          <h4 class="card-title mb-4 text-center"><i class="bi bi-geo-fill"></i> Bizning Joylashuv</h4>
+          <div class="ratio ratio-21x9">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2916.9357234859865!2d-72.57867668450687!3d44.26007597910676!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cb5a89c22e6c68b%3A0x1c6d4d3a1b5e5f5d!2sMontpelier%2C%20VT!5e0!3m2!1sen!2sus!4v1642345678901!5m2!1sen!2sus" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy">
+            </iframe>
+          </div>
+          <div class="text-center mt-3">
+            <a href="https://goo.gl/maps/example" target="_blank" class="btn btn-outline-success">
+              <i class="bi bi-map"></i> Yo'nalishni Olish
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="card shadow border-0 bg-light">
+    <div class="card-body text-center p-5">
+      <h4 class="mb-3"><i class="bi bi-share"></i> Ijtimoiy Tarmoqlarda Biz Bilan Bo'ling</h4>
+      <p class="text-muted mb-4">Yangiliklar, aksiyalar va sayohat maslahatlarini birinchi bo'lib oling!</p>
+      <div class="d-flex justify-content-center gap-3 flex-wrap">
+        <a href="https://facebook.com/vermont-travel" target="_blank" class="btn btn-primary btn-lg">
+          <i class="bi bi-facebook fs-4"></i> Facebook
+        </a>
+        <a href="https://instagram.com/vermont_travel" target="_blank" class="btn btn-danger btn-lg">
+          <i class="bi bi-instagram fs-4"></i> Instagram
+        </a>
+        <a href="https://t.me/vermont_travel" target="_blank" class="btn btn-info btn-lg text-white">
+          <i class="bi bi-telegram fs-4"></i> Telegram
+        </a>
+        <a href="https://twitter.com/vermont_travel" target="_blank" class="btn btn-dark btn-lg">
+          <i class="bi bi-twitter fs-4"></i> Twitter
+        </a>
+        <a href="https://youtube.com/vermont-travel" target="_blank" class="btn btn-danger btn-lg">
+          <i class="bi bi-youtube fs-4"></i> YouTube
+        </a>
+      </div>
+      <div class="mt-4">
+        <p class="mb-0"><strong>@vermont_travel</strong> - Barcha platformalarda</p>
+      </div>
+    </div>
+  </div>
+
 </div>
 
-<footer class="footer bg-success text-white text-center p-3">
-  © 2026 Vermont Tourism
+<footer class="footer text-white mt-5" style="background: linear-gradient(135deg, #0f9b0f 0%, #00d084 100%);">
+  <div class="container py-4">
+    <div class="row">
+      <div class="col-md-4 mb-3">
+        <h5><i class="bi bi-globe-americas"></i> Vermont Travel</h5>
+        <p class="small">Tabiat va sarguzashtlar maskani. Eng yaxshi sayohat tajribalari uchun bizga qo'shiling.</p>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h6>Tezkor Havolalar</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white text-decoration-none"><i class="bi bi-chevron-right"></i> Bosh Sahifa</a></li>
+          <li><a href="activities.html" class="text-white text-decoration-none"><i class="bi bi-chevron-right"></i> Faoliyatlar</a></li>
+          <li><a href="reserve.html" class="text-white text-decoration-none"><i class="bi bi-chevron-right"></i> Bron Qilish</a></li>
+          <li><a href="contact.html" class="text-white text-decoration-none"><i class="bi bi-chevron-right"></i> Aloqa</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4 mb-3">
+        <h6>Biz Bilan Bog'laning</h6>
+        <p class="small mb-2"><i class="bi bi-geo-alt"></i> Montpelier, Vermont</p>
+        <p class="small mb-2"><i class="bi bi-telephone"></i> 1-888-409-7579</p>
+        <p class="small mb-3"><i class="bi bi-envelope"></i> info@vermont-travel.com</p>
+        <div>
+          <a href="https://facebook.com" class="text-white me-3"><i class="bi bi-facebook fs-5"></i></a>
+          <a href="https://instagram.com" class="text-white me-3"><i class="bi bi-instagram fs-5"></i></a>
+          <a href="https://t.me" class="text-white"><i class="bi bi-telegram fs-5"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="bg-white">
+    <div class="text-center">
+      <small>© 2026 Vermont Tourism. Barcha huquqlar himoyalangan.</small>
+    </div>
+  </div>
 </footer>
 
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>

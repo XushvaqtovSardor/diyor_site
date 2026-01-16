@@ -154,3 +154,42 @@ h1, h2, h3, h4, h5 {
   transform: scale(1.02);
 }
 
+.contact-info-card {
+  transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.icon-circle {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, #f0f0f0 0%, #e0e0e0 100%);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.table tbody tr {
+  border-bottom: 1px solid #e9ecef;
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+form .form-control:focus,
+form .form-select:focus {
+  border-color: #00d084;
+  box-shadow: 0 0 0 0.2rem rgba(0, 208, 132, 0.25);
+}
+
+iframe {
+  border-radius: 10px;
+}
+
+
